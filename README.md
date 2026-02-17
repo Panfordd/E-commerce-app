@@ -1,2 +1,2 @@
 # E-commerce-app
-Building an e-commerce app.
+Building a fullstacke-commerce app.
